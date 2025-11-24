@@ -20,17 +20,17 @@ function Hero() {
           </p>
           <div className="flex items-center gap-4">
             <a href="#">
-              <button className="py-3.5 px-[31px] border-[#7C3AED] bg-[#7C3AED]">
+              <button className="py-3.5 px-[31px] rounded-2xl border-[#7C3AED] bg-[#7C3AED]">
                 View My Work
               </button>
             </a>
             <a href="#">
-              <button className="py-3.5 px-[31px] border-[#7C3AED] bg-white">
+              <button className="py-3.5 px-[31px] rounded-2xl border-[#7C3AED] bg-white">
                 Contact Me
               </button>
             </a>
           </div>
-          <div>
+          <div className="flex  mt-4 w-max-[612px] gap-2">
             <a href="#">
               <img src={Linked} alt="" />
             </a>
